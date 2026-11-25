@@ -21,6 +21,17 @@
     "title": "FFSDKDome",
     "version": "1.0"
   },
+  "block-puzzle/1.0/build-5": {
+    "asset_url": "https://github.com/gjxxmy/ios_sdk_demo/releases/download/block-puzzle-1.0-build-5/DemoApp.ipa",
+    "build": "5",
+    "bundle_id": "com.funjo.block.puzzle.arrow.escape.ios",
+    "devices": 12,
+    "sdk_version": "1.0.83",
+    "sha256": "fd9d95854d10031574c453868e08be3ea8a1be97b46ae4b003d1f82581e79dc4",
+    "tag": "block-puzzle-1.0-build-5",
+    "title": "FFSDKDome",
+    "version": "1.0"
+  },
   "color-block-out/1.0/build-1": {
     "asset_url": "https://github.com/gjxxmy/ios_sdk_demo/releases/download/demo-2026-11-03/DemoApp.ipa",
     "build": "1",
