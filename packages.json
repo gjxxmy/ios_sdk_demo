@@ -1,4 +1,16 @@
 {
+  "block-puzzle-game/2.6.1/build-261000": {
+    "asset_url": "https://github.com/gjxxmy/ios_sdk_demo/releases/download/block-puzzle-game-2.6.1-build-261000/TapBlockOut.ipa",
+    "build": "261000",
+    "bundle_id": "com.funjo.block.puzzle.arrow.escape.ios",
+    "devices": 9,
+    "package_kind": "block-puzzle-game",
+    "sdk_version": "1.0.87",
+    "sha256": "c73c215f61ba0c50e6adb7f839872319c39a9674e727f2c06698188634e0c6a3",
+    "tag": "block-puzzle-game-2.6.1-build-261000",
+    "title": "TapBlockOut",
+    "version": "2.6.1"
+  },
   "block-puzzle/1.0/build-1": {
     "asset_url": "https://github.com/gjxxmy/ios_sdk_demo/releases/download/demo-2026-11-02/DemoApp.ipa",
     "build": "1",
